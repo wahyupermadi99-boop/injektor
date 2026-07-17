@@ -1,0 +1,6 @@
+{
+  "name": "Pengisi Data Pihak E-Court",
+  "description": "Aplikasi pembantu pengisian data pihak pada formulir situs e-Court Mahkamah Agung menggunakan parsing AI Gemini dan Bookmarklet pintar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
